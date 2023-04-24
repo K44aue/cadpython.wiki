@@ -28,3 +28,27 @@ Ao executar esse comando, será aberto uma espécie de "editor", e nele, será p
  
 Nesse código se não tiver o primeiro tab antes de print o comando não vai funcionar pois o tab é necessário para abrir um bloco de código.
 
+Executar arquivo de código Python
+Para executar um código já pronto escrito em Python utilizando o terminal, é necessário definir o caminho do arquivo no terminal. Utilizando o Prompt de Comando (ou CMD), utiliza-se principalmente dois comandos:
+
+dir para exibir as pastas e arquivos da pasta atual
+
+cd para mover-se a determinada pasta dentro do diretório atual
+
+Quando dentro do diretório onde se encontra o arquivo de código Python, utiliza-se o comando python, seguido pelo nome do arquivo. Tendo isso em mente, o comando completo ficaria assim:
+
+python arquivo.py
+
+Comandos de entrada Python
+Para receber dados do teclado em um programa escrito em Python, utiliza-se a função input(), alocando-a a uma variável. Dessa maneira, uma variável que armazena os dados inseridos por um usuário ficaria assim:
+
+num1 = input()
+
+Também é possível adicionar uma mensagem antes do usuário, de fato, digitar as informações requisitadas. Para isso, escreve-se a mensagem que se deseja exibir dentro da função input(). Ficaria da seguinte forma:
+
+num1 = input("Primeiro número: ")
+
+Quando se é necessário somar duas variáveis que armazenam a entrada do usuário, é necessário o uso de casting (também conhecido como conversão de valores), que especifica o tipo da variável. Quando não se utiliza dessa prática, as variáveis são tidas como do tipo string e, ao invés de serem somadas, elas são concatenadas. Existem algumas maneiras de se realizar casting:
+
+Na forma abaixo, utiliza-se da alocação dos valores convertidos em variáveis diferentes. Assim, as variáveis que armazenam a entrada não sofrem alteração em seus valores. x = int(num1).
+
