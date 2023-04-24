@@ -23,8 +23,8 @@ Ao executar esse comando, será aberto uma espécie de "editor", e nele, será p
 ## identação
 
 # exemplo
-'if 5>2:
-    ptint("cinco é maior que dois")'
+`if 5>2:
+    ptint("cinco é maior que dois")`
  
 Nesse código se não tiver o primeiro tab antes de print o comando não vai funcionar pois o tab é necessário para abrir um bloco de código.
 
