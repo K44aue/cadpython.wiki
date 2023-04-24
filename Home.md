@@ -37,16 +37,16 @@ cd para mover-se a determinada pasta dentro do diretório atual
 
 Quando dentro do diretório onde se encontra o arquivo de código Python, utiliza-se o comando python, seguido pelo nome do arquivo. Tendo isso em mente, o comando completo ficaria assim:
 
-python arquivo.py
+`python arquivo.py`
 
 Comandos de entrada Python
 Para receber dados do teclado em um programa escrito em Python, utiliza-se a função input(), alocando-a a uma variável. Dessa maneira, uma variável que armazena os dados inseridos por um usuário ficaria assim:
 
-num1 = input()
+`num1 = input()`
 
 Também é possível adicionar uma mensagem antes do usuário, de fato, digitar as informações requisitadas. Para isso, escreve-se a mensagem que se deseja exibir dentro da função input(). Ficaria da seguinte forma:
 
-num1 = input("Primeiro número: ")
+`num1 = input("Primeiro número: ")`
 
 Quando se é necessário somar duas variáveis que armazenam a entrada do usuário, é necessário o uso de casting (também conhecido como conversão de valores), que especifica o tipo da variável. Quando não se utiliza dessa prática, as variáveis são tidas como do tipo string e, ao invés de serem somadas, elas são concatenadas. Existem algumas maneiras de se realizar casting:
 
