@@ -4,7 +4,7 @@ Exemplo de codidigo python:
 
 `Print ("olá mundo")`
  
-#dia 24/04/2023
+# dia 24/04/2023
  
 # consultar versão do Python pelo terminal
 Para consultar a atual versão instalado do Interpretador Python, deve-se abrir o 'cmd' e digitar seguinte comando:
