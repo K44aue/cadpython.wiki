@@ -58,12 +58,12 @@ Na forma abaixo, utiliza-se da alocação dos valores convertidos em variáveis 
   ## O primeiro exercício passado pelo professor foi um multiplicador de números inteiros composto por esses códigos:
 
 
-      ` num1=input("coloca um número")`
-       `num2=input("Coloca essa porra")`
+        `num1=input("coloca um número")
+        num2=input("Coloca essa porra")
 
-       `x=int(num1)`
-       `y=int(num2)`
+        x=int(num1)
+        y=int(num2)
 
-       `resultado= x * y`
+        resultado= x * y
 
-       `print("resultado",resultado)`
+        print("resultado",resultado)`
