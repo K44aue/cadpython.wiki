@@ -4,7 +4,7 @@ Exemplo de codidigo python:
 
 `Print ("olá mundo")`
  
-## dia 24/04/2023
+## dia 24/04/23
  
 # consultar versão do Python pelo terminal
 Para consultar a atual versão instalado do Interpretador Python, deve-se abrir o 'cmd' e digitar seguinte comando:
@@ -52,3 +52,18 @@ Quando se é necessário somar duas variáveis que armazenam a entrada do usuár
 
 Na forma abaixo, utiliza-se da alocação dos valores convertidos em variáveis diferentes. Assim, as variáveis que armazenam a entrada não sofrem alteração em seus valores. x = int(num1).
 
+
+      # 25/04/23
+
+  ## O primeiro exercício passado pelo professor foi um multiplicador de números inteiros composto por esses códigos:
+
+
+       num1=input("coloca um número")
+       num2=input("Coloca essa porra")
+
+       x=int(num1)
+       y=int(num2)
+
+       resultado= x * y
+
+       print("resultado",resultado)
