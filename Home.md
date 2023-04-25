@@ -53,7 +53,7 @@ Quando se é necessário somar duas variáveis que armazenam a entrada do usuár
 Na forma abaixo, utiliza-se da alocação dos valores convertidos em variáveis diferentes. Assim, as variáveis que armazenam a entrada não sofrem alteração em seus valores. x = int(num1).
 
 
-      # 25/04/23
+   # 25/04/23
 
   ## O primeiro exercício passado pelo professor foi um multiplicador de números inteiros composto por esses códigos:
 
