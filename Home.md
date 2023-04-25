@@ -67,3 +67,9 @@ Na forma abaixo, utiliza-se da alocação dos valores convertidos em variáveis 
         resultado= x * y
 
         print("resultado",resultado)`
+
+
+   ## Segundo exercício:
+  
+   Também foi proposta uma atividade em que fosse possível, por meio de um código Python, verificar a maioridade do usuário, com base na idade que inserida pelo mesmo, e exibir na tela se o usuário é maior de idade ou não. Para a resolução desse problema, escrevi um outro código, com título [majority-verifier.py](https://github.com/PortalSoap/anotacoes-python/blob/main/majority-verifier.py), que pode ser encontrado clicando no link citado, ou alternativamente, na página inicial desse repositório.
+
