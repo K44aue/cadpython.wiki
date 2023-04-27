@@ -76,6 +76,19 @@ Na forma abaixo, utiliza-se da alocação dos valores convertidos em variáveis 
 
  # Dia 27/04/23 
 
- **1.** Oque é RENPY?
- **Resposta:** 
+ 1. O que é Ren'Py?
+
+Reposta: Ren'Py é uma game engine capaz de criar jogos "visual novel", um gênero de jogo.
+
+2. Como fazemos para instalar e criar um novo jogo usando Ren'Py?
+
+Reposta: Para realizar a instalação do Ren'py, é necessário acessar o [site oficial da game engine](https://www.renpy.org/) e realizar o processo de download e extração do software e então, será possível criar um novo projeto através do editor instalado.
+
+3. Qual o comando para criar um novo personagem?
+
+Reposta: Utilizando a função define, é possível criar uma variável de personagem e definir um nome para ele, utilizando a função Character().
+
+4. Como exibir a fala do personagem?
+
+Reposta: Para exibir a fala do personagem, é necessário utilizar a variável do personagem desejado, seguido da frase que será exibida pelo mesmo.
 
