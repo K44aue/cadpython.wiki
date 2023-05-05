@@ -92,5 +92,7 @@ Reposta: Utilizando a função define, é possível criar uma variável de perso
 
 Reposta: Para exibir a fala do personagem, é necessário utilizar a variável do personagem desejado, seguido da frase que será exibida pelo mesmo.
 
+https://github.com/K44aue/jogopynthon
+
 
 
