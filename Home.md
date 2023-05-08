@@ -94,5 +94,7 @@ Reposta: Para exibir a fala do personagem, é necessário utilizar a variável d
 
 https://github.com/K44aue/jogopynthon
 
+*Dia 08/05/23
+
 
 
